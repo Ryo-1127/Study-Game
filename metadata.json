@@ -1,0 +1,6 @@
+{
+  "name": "GAME NIGHT - レトロ勉強四択アカデミー",
+  "description": "レトロピクセルゲーム風の4択勉強アプリ。国語・数学・英語・社会・理科の5教科ステージ（各10問）を攻略し、ポイントでガチャを引いて偉人コレクションを集めよう！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
